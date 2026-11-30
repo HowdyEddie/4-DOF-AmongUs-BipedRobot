@@ -1,0 +1,27 @@
+ REQUIRED BOARD MANAGER AND LIBRARIES
+
+1. ESP8266 Arduino Core
+   Provides board support for the Wemos D1 mini, including Arduino.h,
+   ESP8266WiFi.h, WiFiUdp.h, and the ESP8266-compatible Servo library.
+
+   Download / installation:
+   https://github.com/esp8266/Arduino
+
+   Board Manager installation guide:
+   https://arduino-esp8266.readthedocs.io/en/latest/installing.html
+
+2. ServoEasing
+   Provides smooth, eased servo movement.
+   Required by the sketch's ServoEasing.hpp include.
+
+   Download:
+   https://github.com/ArminJo/ServoEasing
+
+   Releases:
+   https://github.com/ArminJo/ServoEasing/releases
+
+3. Arduino IDE
+   Software used to open, compile, and upload the sketch.
+
+   Download:
+   https://www.arduino.cc/en/software
