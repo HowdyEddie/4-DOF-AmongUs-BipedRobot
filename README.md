@@ -1,4 +1,4 @@
-# D1 Mini Biped Robot
+# Biped Robot
 
 Arduino software for a Wemos D1 mini (ESP8266) robot with biped and wheel modes. The robot receives commands from RoboLink over Wi-Fi and uses them to control its movement.
 
